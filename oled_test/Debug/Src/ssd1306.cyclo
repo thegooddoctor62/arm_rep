@@ -1,0 +1,10 @@
+../Src/ssd1306.c:21:13:ssd1306_WriteCommand	2
+../Src/ssd1306.c:34:13:ssd1306_WriteData	3
+../Src/ssd1306.c:50:9:ssd1306_Init	2
+../Src/ssd1306.c:94:6:ssd1306_Fill	3
+../Src/ssd1306.c:101:6:ssd1306_Clear	1
+../Src/ssd1306.c:105:6:ssd1306_UpdateScreen	1
+../Src/ssd1306.c:119:6:ssd1306_DrawPixel	4
+../Src/ssd1306.c:135:6:ssd1306_SetCursor	1
+../Src/ssd1306.c:140:6:ssd1306_WriteChar	8
+../Src/ssd1306.c:176:6:ssd1306_WriteString	3
